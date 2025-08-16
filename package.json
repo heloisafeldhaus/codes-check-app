@@ -1,0 +1,16 @@
+{
+  "name": "code-dji-intelbras",
+  "version": "1.0.0",
+  "description": "Estabelecer a conexão entre dois códigos EAN (DJI e Intelbras).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@electron-forge/cli": "^7.8.3",
+    "@electron-forge/plugin-vite": "^7.8.3",
+    "electron": "^37.2.6"
+  }
+}
